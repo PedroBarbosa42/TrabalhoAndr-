@@ -1,0 +1,12 @@
+# Dependências do Node (NUNCA enviar ao GitHub)
+node_modules/
+
+# Arquivos de build/produção
+dist/
+build/
+
+# Arquivos de configuração local do sistema ou IDE
+.env
+.env.local
+.DS_Store
+.vscode/
