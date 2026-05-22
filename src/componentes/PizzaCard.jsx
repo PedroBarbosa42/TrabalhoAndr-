@@ -6,9 +6,9 @@ function PizzaCard({ imagem, nome, ingredientes, preco, onPedir }) {
     <article className="cartao-pizza">
       <img src={imagem} alt={`Foto da Pizza de ${nome}`} />
       <h2 className="sabor-nome">{nome}</h2>
-      <p class="sabor-ingredientes">{ingredientes}</p>
-      <p class="sabor-preco">R$ {preco.toFixed(2).replace('.', ',')}</p>
-      <button onClick={() => onPedir(nome)} className="botao-pedir" style={{ border: 'none', cursor: 'pointer' }}>
+      <p className="sabor-ingredientes">{ingredientes}</p>
+      <p className="sabor-preco">R$ {preco.toFixed(2).replace('.', ',')}</p>
+      <button type="button" onClick={() => onPedir?.(nome)} className="botao-pedir" style={{ border: 'none', cursor: 'pointer' }}>
         Pedir Agora
       </button>
     </article>

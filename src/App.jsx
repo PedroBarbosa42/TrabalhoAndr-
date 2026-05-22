@@ -10,21 +10,21 @@ function App() {
       nome: "Calabresa Clássica",
       ingredientes: "Massa fina, molho de tomate, muita calabresa e cebola fatiada.",
       preco: 45.00,
-      imagem: "imagens/PizzaCalabresa.png"
+      imagem: "https://via.placeholder.com/400x300?text=Calabresa+Cl%C3%A1ssica"
     },
     {
       id: 2,
       nome: "Margherita Especial",
       ingredientes: "Mussarela fresca, tomate, manjericão e um fio de azeite.",
       preco: 50.00,
-      imagem: "imagens/PizzaMarguerita.jpg"
+      imagem: "https://via.placeholder.com/400x300?text=Margherita+Especial"
     },
     {
       id: 3,
       nome: "Frango com Catupiry",
       ingredientes: "Frango desfiado temperado coberto com autêntico Catupiry.",
       preco: 55.00,
-      imagem: "imagens/PizzaFrango.png"
+      imagem: "https://via.placeholder.com/400x300?text=Frango+com+Catupiry"
     }
   ];
 
@@ -32,10 +32,10 @@ function App() {
   const [pedidoAtual, setPedidoAtual] = useState('');
 
   // Função disparada ao clicar no botão do componente filho
-  const lidarComPedido = (nomeDaPizza) => {
-    setPedidoAtual(nomeDaPizza);
-    alert(`Sucesso! Você adicionou ${nomeDaPizza} ao seu pedido.`);
-  };
+  const lidarComPedido = (nomePizza) => {
+    setPedidoAtual(nomePizza);
+    alert(`Você pediu: ${nomePizza}`);
+  }
 
   return (
     <div>
